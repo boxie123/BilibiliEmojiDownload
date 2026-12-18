@@ -40073,5 +40073,40 @@
     "id": 10698,
     "name": "魔法航线",
     "item": 1797329291001
+  },
+  {
+    "id": 10699,
+    "name": "卷卷猫收藏集动态",
+    "item": 1797405878001
+  },
+  {
+    "id": 10700,
+    "name": "卷卷猫收藏集静态",
+    "item": 1797405692001
+  },
+  {
+    "id": 10701,
+    "name": "老师好我叫飞莎儿（充电）",
+    "item": "https://www.bilibili.com/h5/upower/index?navhide=1&mid=149890182&prePage=emote"
+  },
+  {
+    "id": 10702,
+    "name": "blacksouls动态表情包",
+    "item": 1797235861001
+  },
+  {
+    "id": 10703,
+    "name": "言和自有频率动态表情包",
+    "item": 1797331634001
+  },
+  {
+    "id": 10704,
+    "name": "言和自有频率静态表情包",
+    "item": 1797331593001
+  },
+  {
+    "id": 10705,
+    "name": "kangpang学吧（充电）",
+    "item": "https://www.bilibili.com/h5/upower/index?navhide=1&mid=325281342&prePage=emote"
   }
 ]
