@@ -40333,5 +40333,35 @@
     "id": 10751,
     "name": "喜欢你喵",
     "item": 1795593759001
+  },
+  {
+    "id": 10752,
+    "name": "帅气迷人小草草（充电）",
+    "item": "https://www.bilibili.com/h5/upower/index?navhide=1&mid=264523979&prePage=emote"
+  },
+  {
+    "id": 10753,
+    "name": "诸葛墨镜（充电）",
+    "item": "https://www.bilibili.com/h5/upower/index?navhide=1&mid=76783215&prePage=emote"
+  },
+  {
+    "id": 10754,
+    "name": "潮光典藏表情包",
+    "item": 1796801402001
+  },
+  {
+    "id": 10755,
+    "name": "崔兔子表情包",
+    "item": 1798109574001
+  },
+  {
+    "id": 10756,
+    "name": "阿梓溯光奇旅表情包",
+    "item": 1797923486001
+  },
+  {
+    "id": 10757,
+    "name": "夜的昼鸣曲",
+    "item": 1796208201001
   }
 ]
